@@ -1,4 +1,4 @@
-************** Welcome to the ToDo-Aplication Technical Documentation.**************
+**************** Welcome to the ToDo-Aplication Technical Documentation.****************
 
 
 1. [Introduction](https://github.com/AdroitPop/ToDo-Aplication/wiki/Introduction)
